@@ -1,6 +1,6 @@
 ---
 name: "context-continuity"
-description: "建立、诊断和迭代跨 Agent、跨会话、跨工具的项目上下文协作机制。适用于交接丢失决定、旧摘要覆盖新正文、多个信源冲突、重复纠正仍不生效，或需要统一项目规则与接续方式。普通业务修改、单次文件查询和仅要求总结聊天时，不启动项目治理。"
+description: "建立、诊断和迭代跨 Agent、跨会话、跨工具的项目上下文协作机制。适用于交接丢失决定、旧摘要覆盖新正文、多个信源冲突、重复纠正仍不生效，或需要统一项目规则与接续方式。普通业务修改、单次文件查询和仅要求总结聊天时，不启动项目治理。Cross-agent and cross-session context continuity, handoff contracts, single-source-of-truth governance, and AGENTS.md rule hygiene."
 license: "MIT"
 ---
 
