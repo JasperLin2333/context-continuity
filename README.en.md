@@ -17,6 +17,7 @@ Context Continuity addresses the handoff *process*, not just the size of a summa
 - **Source of truth:** identify which files contain the latest authoritative project facts, decisions, and constraints.
 - **Task handoff:** transfer the goal, current status, relevant evidence, accepted decisions, unresolved questions, and editing scope.
 - **Safe continuation:** inspect the current files before modifying them, preserve human edits, and avoid reviving outdated plans.
+- **Decision history:** trace a change to the evidence that prompted it, keep paused work separate from rejected options, and resume at the first unfinished step. See the [worked example](references/examples.md).
 - **Learning from failure:** determine whether a recurring mistake comes from missing context, poor retrieval, conflicting rules, or execution; repair the right layer instead of adding more generic instructions.
 
 ## Quick start
