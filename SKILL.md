@@ -1,12 +1,22 @@
 ---
 name: "context-continuity"
-description: "建立、诊断和迭代跨 Agent、跨会话、跨工具的项目上下文协作机制。适用于项目多轮改口后需要恢复进度、交接丢失决定、旧摘要覆盖新正文、多个信源冲突、重复纠正仍不生效，或需要统一项目规则与接续方式。普通业务修改、单次文件查询和仅要求总结聊天时，不启动项目治理。Cross-agent and cross-session context continuity, handoff contracts, single-source-of-truth governance, and AGENTS.md rule hygiene."
+description: "让换窗口、换 Agent 协作不失忆：30 秒只读项目上下文体检、生成可复制的换窗口交接块、建立统一信源与精简规则入口。适用于多轮改口后恢复进度、交接丢失决定、旧摘要覆盖新正文、多个信源冲突、重复纠正不生效或首次体检项目协作机制。普通业务修改和单次文件查询不启动治理。Cross-agent and cross-session context continuity, instant context audit, handoff contracts, and single-source-of-truth governance."
 license: "MIT"
 ---
 
 # 上下文协作治理
 
 帮助接手任务的 Agent 找到当前目标、有效决定和维护源，把成果写回正确位置。先适配项目已有机制，只修实际缺口；本 Skill 不自动同步聊天、共享文件或模型状态，也不替代调度和访问控制。
+
+## 首次使用与 3 个开箱动作
+
+装好后无需长篇配置，按用户当前需求立刻交付可见结果：
+
+| 你想立刻做什么 | 直接对 AI 说 | Agent 立刻产出 |
+| --- | --- | --- |
+| **30 秒项目体检**（只读，推荐首试） | “用 context-continuity 体检一下这个项目”或“试试怎么用” | 只读扫现有入口、规则与关键文档，列出换会话最容易丢的 3 个决策风险和最值得先补的 1 处入口，不改文件 |
+| **生成换窗口交接块** | “整理一份交接上下文，我准备开新窗口” | 输出 ≤10 行标准交接块（目标 / 已定决策与依据 / 正在改的文件 / 下一步 / 未验证项），复制到新会话即可续接 |
+| **补最小协作入口**（确认后写入） | “按你建议补一份最小项目入口规则” | 沿用项目已有目录，补一份 30–50 行精简入口（如 `AGENTS.md`），不另建复杂台账 |
 
 ## 根据任务取用
 

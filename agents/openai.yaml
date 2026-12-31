@@ -1,4 +1,4 @@
 interface:
   display_name: "上下文协作治理"
-  short_description: "建立和修复跨 Agent 的上下文接续、统一信源与成果回写机制，并按真实问题持续迭代"
-  default_prompt: "使用 $context-continuity，检查当前项目的信源、任务接续和成果回写机制，沿用已有规则，在本次授权范围内修复实际缺口并说明验证依据。"
+  short_description: "30 秒项目上下文体检、换窗口无损交接块与统一信源治理，让跨 Agent 接力不失忆"
+  default_prompt: "使用 $context-continuity：首次试用先对当前项目做 30 秒只读上下文体检；需要换会话时生成精简交接块；获得授权后再沿用已有规则修复信源与回写缺口。"
